@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 16px;
+    background: #f8faf5;
+    color: #26382a;
+}
+
+a {
+    display: inline-block;
+    margin-right: 8px;
+    margin-bottom: 8px;
+    padding: 10px 14px;
+    border-radius: 6px;
+    background: #28613d;
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    background: #1d472d;
+}
